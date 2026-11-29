@@ -22,7 +22,12 @@ else:
     requests = lazy.load("requests")
 
 
-url_base = "https://huggingface.co/JackismyShephard/ultimate-rvc/resolve/main/Resources"
+url_base = "https://github.com/seruvseruv-boop/ultimate-rvc/releases/download/resources-v1"
+
+
+def _build_resource_url(remote_folder: str, file_name: str) -> str:
+    asset_name = f"{remote_folder}{file_name}".replace("/", "--")
+    return f"{url_base}/{asset_name}"
 
 pretraineds_hifigan_list = [
     (
@@ -81,8 +86,8 @@ def get_file_size_if_missing(file_list):
         for file in files:
             destination_path = os.path.join(local_folder, file)
             if not pathlib.Path(destination_path).exists():
-                url = f"{url_base}/{remote_folder}{file}"
-                response = requests.head(url)
+                url = _build_resource_url(remote_folder, file)
+                response = requests.head(url, allow_redirects=True)
                 total_size += int(response.headers.get("content-length", 0))
     return total_size
 
@@ -115,7 +120,7 @@ def download_mapping_files(file_mapping_list, global_bar):
             for file in file_list:
                 destination_path = os.path.join(local_folder, file)
                 if not pathlib.Path(destination_path).exists():
-                    url = f"{url_base}/{remote_folder}{file}"
+                    url = _build_resource_url(remote_folder, file)
                     futures.append(
                         executor.submit(
                             download_file,

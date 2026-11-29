@@ -1,9 +1,8 @@
 # Ultimate RVC
 
 [![PyPI version](https://badge.fury.io/py/ultimate-rvc.svg)](https://badge.fury.io/py/ultimate-rvc)
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JackismyShephard/ultimate-rvc/blob/main/notebooks/ultimate_rvc_colab.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/seruvseruv-boop/ultimate-rvc/blob/main/notebooks/ultimate_rvc_colab.ipynb)
 [![Discord Server](https://dcbadge.limes.pink/api/server/https://discord.gg/T4ejEz8HtX?style=flat&compact=true&theme=default-inverted)](https://discord.gg/https://discord.gg/T4ejEz8HtX)
-[![Open In Huggingface](https://huggingface.co/datasets/huggingface/badges/resolve/main/open-in-hf-spaces-sm.svg)](https://huggingface.co/spaces/JackismyShephard/ultimate-rvc)
 
 An extension of [AiCoverGen](https://github.com/SociallyIneptWeeb/AICoverGen), which provides several new features and improvements, enabling users to generate audio-related content using RVC with ease. Ideal for people who want to incorporate singing functionality into their AI assistant/chatbot/vtuber, hear their favourite character sing their favourite song or have their favorite character read their favorite books aloud.
 
@@ -30,7 +29,7 @@ Courtesy of [AiThatSpeaks](https://www.youtube.com/@Ai-Universe-x9j)
 
 ## Online Platforms
 
-For those without a powerful enough NVIDIA GPU, you may try out Ultimate RV using [Google Colab](https://colab.research.google.com/github/JackismyShephard/ultimate-rvc/blob/main/notebooks/ultimate_rvc_colab.ipynb). Additionally, Ultimate RVC is also hosted on [Huggingface Spaces](https://huggingface.co/spaces/JackismyShephard/ultimate-rvc), although GPU acceleration is not available there. For those who want to run Ultimate RVC locally, follow the setup guide below.
+For those without a powerful enough NVIDIA GPU, you may try out Ultimate RVC using [Google Colab](https://colab.research.google.com/github/seruvseruv-boop/ultimate-rvc/blob/main/notebooks/ultimate_rvc_colab.ipynb). For those who want to run Ultimate RVC locally, follow the setup guide below.
 
 ## Local Setup
 
@@ -54,7 +53,7 @@ Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
 ### Clone Ultimate RVC repository
 
 ```console
-git clone https://github.com/JackismyShephard/ultimate-rvc
+git clone https://github.com/seruvseruv-boop/ultimate-rvc
 cd ultimate-rvc
 ```
 
@@ -164,7 +163,7 @@ The behaviour of the Ultimate RVC project can be customized via a number of envi
 
 ## Help & Community
 
-If you experience (reproducible) bugs or have specific feature requests we encourage you to file a new issue here on GitHub. For broader discussions on the development of Ultimate RVC, as well as connecting with other users, we encourage you to join our Discord [server](https://discord.gg/T4ejEz8HtX) or check out the [Discussions](https://github.com/JackismyShephard/ultimate-rvc/discussions) page here on GitHub.
+If you experience (reproducible) bugs or have specific feature requests we encourage you to file a new issue here on GitHub (`seruvseruv-boop/ultimate-rvc`).
 
 ## Terms of Use
 

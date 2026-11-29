@@ -127,45 +127,34 @@ def load_embedding(embedder_model, custom_embedder=None):
         "korean-hubert-base": os.path.join(embedder_root, "korean_hubert_base"),
     }
 
+    release_base = "https://github.com/seruvseruv-boop/ultimate-rvc/releases/download/resources-v1"
     online_embedders = {
-        "contentvec": (
-            "https://huggingface.co/JackismyShephard/ultimate-rvc/resolve/main/Resources/embedders/contentvec/pytorch_model.bin"
-        ),
-        "spin": (
-            "https://huggingface.co/JackismyShephard/ultimate-rvc/resolve/main/Resources/embedders/spin/pytorch_model.bin"
-        ),
-        "spin-v2": (
-            "https://huggingface.co/JackismyShephard/ultimate-rvc/resolve/main/Resources/embedders/spin-v2/pytorch_model.bin"
-        ),
+        "contentvec": f"{release_base}/embedders--contentvec--pytorch_model.bin",
+        "spin": f"{release_base}/embedders--spin--pytorch_model.bin",
+        "spin-v2": f"{release_base}/embedders--spin-v2--pytorch_model.bin",
         "chinese-hubert-base": (
-            "https://huggingface.co/JackismyShephard/ultimate-rvc/resolve/main/Resources/embedders/chinese_hubert_base/pytorch_model.bin"
+            f"{release_base}/embedders--chinese_hubert_base--pytorch_model.bin"
         ),
         "japanese-hubert-base": (
-            "https://huggingface.co/JackismyShephard/ultimate-rvc/resolve/main/Resources/embedders/japanese_hubert_base/pytorch_model.bin"
+            f"{release_base}/embedders--japanese_hubert_base--pytorch_model.bin"
         ),
         "korean-hubert-base": (
-            "https://huggingface.co/JackismyShephard/ultimate-rvc/resolve/main/Resources/embedders/korean_hubert_base/pytorch_model.bin"
+            f"{release_base}/embedders--korean_hubert_base--pytorch_model.bin"
         ),
     }
 
     config_files = {
-        "contentvec": (
-            "https://huggingface.co/JackismyShephard/ultimate-rvc/resolve/main/Resources/embedders/contentvec/config.json"
-        ),
-        "spin": (
-            "https://huggingface.co/JackismyShephard/ultimate-rvc/resolve/main/Resources/embedders/spin/config.json"
-        ),
-        "spin-v2": (
-            "https://huggingface.co/JackismyShephard/ultimate-rvc/resolve/main/Resources/embedders/spin-v2/config.json"
-        ),
+        "contentvec": f"{release_base}/embedders--contentvec--config.json",
+        "spin": f"{release_base}/embedders--spin--config.json",
+        "spin-v2": f"{release_base}/embedders--spin-v2--config.json",
         "chinese-hubert-base": (
-            "https://huggingface.co/JackismyShephard/ultimate-rvc/resolve/main/Resources/embedders/chinese_hubert_base/config.json"
+            f"{release_base}/embedders--chinese_hubert_base--config.json"
         ),
         "japanese-hubert-base": (
-            "https://huggingface.co/JackismyShephard/ultimate-rvc/resolve/main/Resources/embedders/japanese_hubert_base/config.json"
+            f"{release_base}/embedders--japanese_hubert_base--config.json"
         ),
         "korean-hubert-base": (
-            "https://huggingface.co/JackismyShephard/ultimate-rvc/resolve/main/Resources/embedders/korean_hubert_base/config.json"
+            f"{release_base}/embedders--korean_hubert_base--config.json"
         ),
     }
 
